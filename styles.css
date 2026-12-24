@@ -373,7 +373,7 @@ p {
   justify-self: center;
   text-align: center;
   font-size: 12px;
-  opacity: 0.7;
+  opacity: 1;
 }
 
 .site-footer-crafted a {
@@ -515,6 +515,6 @@ p {
   }
 }
 
-.studio-merke { display: block; width: 104px; margin: 0 auto 8px; opacity: 0.55; transition: opacity 0.18s ease; }
+.studio-merke { display: block; width: 68px; margin: 0 auto 8px; opacity: .9; transition: opacity 0.18s ease; }
 .studio-merke:hover { opacity: 1; }
 .studio-merke img { width: 100%; height: auto; display: block; }
